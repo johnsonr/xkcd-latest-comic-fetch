@@ -1,0 +1,5 @@
+# OS artifacts
+.DS_Store
+
+# Cached API response (regenerate with fetch_comic.sh)
+latest_comic.json
