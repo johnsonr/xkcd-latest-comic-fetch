@@ -1,7 +1,13 @@
 {
   "num": 3230,
   "title": "Overton",
+  "safe_title": "Overton",
   "img": "https://imgs.xkcd.com/comics/overton.png",
   "alt": "I think I accidentally installed an Overton window in my bedroom. A few months ago, the sun wasn't in my face in the morning, but now it is.",
-  "date": "2026-04-08"
+  "transcript": "",
+  "link": "",
+  "news": "",
+  "year": "2026",
+  "month": "4",
+  "day": "8"
 }
